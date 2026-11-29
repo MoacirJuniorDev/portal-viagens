@@ -1,0 +1,43 @@
+.card {
+  background-color: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.14);
+}
+
+.imagem {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+}
+
+.conteudo {
+  padding: 1.25rem;
+}
+
+.pais {
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: #0284c7;
+  letter-spacing: 0.05em;
+}
+
+.titulo {
+  margin: 0.35rem 0 0.5rem;
+  font-size: 1.3rem;
+  color: #0f172a;
+}
+
+.descricao {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: #475569;
+}
